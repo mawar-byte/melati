@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Asri Kusumaningsih — Nuansa Laut Elegan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container">
+        <a class="logo" href="#">Asri Kusumaningsih</a>
+        <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+        <ul class="nav-list">
+          <li><a href="#about">Tentang</a></li>
+          <li><a href="#services">Layanan</a></li>
+          <li><a href="#portfolio">Portofolio</a></li>
+          <li><a href="#contact">Kontak</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-content">
+            <p class="eyebrow">Asri Kusumaningsih</p>
+            <h1>Pengalaman digital dengan sentuhan laut yang memukau.</h1>
+            <p class="lead">Menjadikan setiap halaman sebagai pelayaran indah: elegan, lembut, dan penuh harmoni.</p>
+            <p class="hero-cta">
+              <a class="btn primary" href="#contact">Konsultasi Premium</a>
+              <a class="btn ghost" href="#features">Temukan Fitur</a>
+            </p>
+          </div>
+          <div class="hero-media">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1200&auto=format&fit=crop" alt="Ocean waves">
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="container about">
+        <h2>Tentang Kami</h2>
+        <p>Kami membuat desain yang bersih, fungsional, dan estetis. Fokus pada kualitas, performa, dan kemudahan penggunaan.</p>
+      </section>
+
+      <section id="services" class="container services">
+        <h2>Layanan</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Desain Web Eksklusif</h3>
+            <p>Website premium bernuansa laut untuk meningkatkan citra dan menarik perhatian audiens.</p>
+            <button class="btn secondary" data-modal="web">Lihat Detail</button>
+          </article>
+          <article class="card">
+            <h3>Identitas Visual</h3>
+            <p>Branding yang elegan, modern, dan memikat seperti ombak lembut di pagi hari.</p>
+            <button class="btn secondary" data-modal="brand">Lihat Detail</button>
+          </article>
+          <article class="card">
+            <h3>Portofolio Artistik</h3>
+            <p>Tampilkan karya Anda dengan elegan dan nilai estetika yang tak terlupakan.</p>
+            <button class="btn secondary" data-modal="portfolio">Lihat Detail</button>
+          </article>
+        </div>
+      </section>
+
+      <section id="features" class="container features">
+        <h2>Fitur Interaktif</h2>
+        <div class="grid feature-grid">
+          <article class="feature-card">
+            <h3>Scroll Halus</h3>
+            <p>Pengalaman browsing nyaman dengan transisi lembut antar bagian.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Galeri Klik</h3>
+            <p>Setiap karya dapat diklik untuk melihat detail dan inspirasi visual yang tepat.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Form Kontak</h3>
+            <p>Tombol aksi jelas untuk memudahkan klien menghubungi dan meminta konsultasi.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="portfolio" class="container portfolio">
+        <h2>Portofolio</h2>
+        <div class="grid">
+          <figure class="work clickable" data-modal="project1">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=800&auto=format&fit=crop" alt="Project 1">
+            <figcaption>Proyek Ombak — Landing page brand kreatif</figcaption>
+          </figure>
+          <figure class="work clickable" data-modal="project2">
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?q=80&w=800&auto=format&fit=crop" alt="Project 2">
+            <figcaption>Proyek Biru — Identitas visual premium</figcaption>
+          </figure>
+          <figure class="work clickable" data-modal="project3">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=800&auto=format&fit=crop" alt="Project 3">
+            <figcaption>Proyek Senja — Portofolio digital elegan</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="container testimonials">
+        <h2>Testimoni</h2>
+        <div class="grid">
+          <blockquote class="quote">"Desainnya elegan dan mudah digunakan." — A. Putri</blockquote>
+          <blockquote class="quote">"Proses cepat dan komunikasinya jelas." — B. Santoso</blockquote>
+          <blockquote class="quote">"Hasil melampaui harapan kami." — C. Wijaya</blockquote>
+        </div>
+      </section>
+
+      <section id="contact" class="container contact">
+        <h2>Kontak</h2>
+        <p>Isi formulir singkat dan kami akan menghubungi Anda.</p>
+        <form id="contactForm" class="contact-form">
+          <div class="field-group">
+            <input type="text" name="name" placeholder="Nama" required>
+            <input type="email" name="email" placeholder="Email" required>
+          </div>
+          <textarea name="message" placeholder="Pesan" rows="5" required></textarea>
+          <button class="btn primary" type="submit">Kirim</button>
+        </form>
+      </section>
+    </main>
+
+    <div class="modal-overlay hidden" id="modalOverlay">
+      <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <button class="modal-close" aria-label="Tutup modal">×</button>
+        <h3 id="modalTitle">Detail</h3>
+        <p id="modalText">Informasi lengkap akan muncul di sini ketika tombol ditekan.</p>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; 2026 Asri Kusumaningsih — All rights reserved.</p>
+        <nav class="social">
+          <a href="#">Twitter</a>
+          <a href="#">LinkedIn</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
